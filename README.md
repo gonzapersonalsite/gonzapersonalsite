@@ -25,7 +25,8 @@ gonzalo — full stack developer · Palma de Mallorca, Spain 🏝️
 $ cat about.txt
 I build complete applications for the web, desktop and mobile, and the
 infrastructure they run on. Systems and networking background, so I like
-knowing what happens below the framework too.
+knowing what happens below the framework too. I learn quickly and adapt
+to new technologies.
 
 $ cat now.txt
 building a 2D sandbox game in Godot 🎮
@@ -90,7 +91,7 @@ Upstream: two merged pull requests to the [alarm](https://github.com/gdelatailla
 
 <br/>
 
-**Hola, soy Gonzalo**, desarrollador full stack en Palma de Mallorca. Construyo aplicaciones completas para web, escritorio y móvil, y también la infraestructura donde corren. Vengo de sistemas y redes, así que me gusta entender lo que pasa por debajo del framework.
+**Hola, soy Gonzalo**, desarrollador full stack en Palma de Mallorca. Construyo aplicaciones completas para web, escritorio y móvil, y también la infraestructura donde corren. Vengo de sistemas y redes, así que me gusta entender lo que pasa por debajo del framework. Aprendo rápido y me adapto a nuevas tecnologías.
 
 **Cómo construyo:** arquitectura hexagonal (el dominio en el centro, la E/S en los bordes), Feature-Sliced Design en el frontend, SOLID aplicado de forma verificable, DRY sobre conocimiento y no sobre líneas parecidas, tests como parte de la funcionalidad, cero código muerto y decisiones documentadas en ADRs.
 
