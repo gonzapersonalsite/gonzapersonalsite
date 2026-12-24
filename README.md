@@ -12,7 +12,7 @@
 <br/>
 
 <a href="https://mi-portafolio-gonzalo.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/gonzalo-martinez-garcia-353507370"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/gonzalo-martinez-garcia-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://gonzaloapps.es/"><img src="https://img.shields.io/badge/Gonzalo_Apps-D4A373?style=for-the-badge&logo=googleplay&logoColor=black" alt="Gonzalo Apps" /></a>
 <img src="https://img.shields.io/badge/Open_to_work-2EA043?style=for-the-badge" alt="Open to work" />
 
@@ -100,6 +100,6 @@ Upstream: two merged pull requests to the [alarm](https://github.com/gdelatailla
 
 **Upstream:** dos pull requests aceptadas en el plugin de Flutter [alarm](https://github.com/gdelataillade/alarm): mostrar la alarma sonando en una actividad propia de la app ([#410](https://github.com/gdelataillade/alarm/pull/410)) y una acción de posponer en la notificación ([#411](https://github.com/gdelataillade/alarm/pull/411)).
 
-¿Hablamos? → [Portfolio](https://mi-portafolio-gonzalo.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gonzalo-martinez-garcia-353507370) · [Gonzalo Apps](https://gonzaloapps.es/)
+¿Hablamos? → [Portfolio](https://mi-portafolio-gonzalo.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gonzalo-martinez-garcia-dev) · [Gonzalo Apps](https://gonzaloapps.es/)
 
 </details>
